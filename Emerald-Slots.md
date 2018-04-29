@@ -1,0 +1,1 @@
+This will eventually have Emerald encounter tables.
